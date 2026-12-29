@@ -1,0 +1,13 @@
+{
+  "name": "fatiaoagent-market",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Official and community index for Fatiao Agent skills, plugins, and bots",
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/selfcheck.mjs",
+    "crawl": "node scripts/crawl-tagged.mjs"
+  }
+}

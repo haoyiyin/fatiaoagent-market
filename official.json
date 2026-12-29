@@ -1,0 +1,1470 @@
+{
+  "version": 1,
+  "generated": "2026-12-29T04:32:29.716Z",
+  "items": [
+    {
+      "id": "official:skill:agent-browser",
+      "kind": "skill",
+      "slug": "agent-browser",
+      "name": "浏览器自动化",
+      "nameEn": "Agent Browser",
+      "description": "面向 AI 的浏览器自动化 CLI。支持打开/填表/点击/截图/数据提取/网页测试等完整操作，并可自动化 Electron 桌面应用（VS Code、Slack、Discord、Figma、Notion、Spotify）、处理 Slack 未读与消息搜索，以及在 Vercel 沙盒微虚拟机或 AWS Bedrock AgentCore 云端浏览器中运行。相比内置工具，优先使用 agent-browser。",
+      "descriptionEn": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Triggers include requests to “open a website“, “fill out a form“, “click a button“, “take a screenshot“, “scrape data from a page“, “test this web app“, “login to a site“, “automate browser actions“, or any task requiring programmatic web interaction. Also use for exploratory testing, dogfooding, QA, bug hunts, or reviewing app quality. Also use for automating ",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/agent-browser",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3785631586",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-agent-browser-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "b982a2012a904b09feedf082047dc905c7630d093986239fc7388e6d95e466d7",
+          "size": 1803,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:architecture-diagram",
+      "kind": "skill",
+      "slug": "architecture-diagram",
+      "name": "架构图",
+      "nameEn": "Architecture Diagram",
+      "description": "深色主题的 SVG 架构/云/基础设施图表生成器，以独立 HTML 文件输出，无需外部工具或 API。",
+      "descriptionEn": "Dark-themed SVG architecture/cloud/infra diagrams as HTML.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/architecture-diagram",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3785721063",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-architecture-diagram-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "38908453c097fd4ad9e1466cbadcf749354181504573d8a8846166602b808dfb",
+          "size": 5956,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:caveman",
+      "kind": "skill",
+      "slug": "caveman",
+      "name": "洞穴模式",
+      "nameEn": "Caveman",
+      "description": "超压缩沟通模式，实测减少 65% 输出 token，保留完整技术准确性。支持 lite / full（默认）/ ultra / wenyan-lite / wenyan-full / wenyan-ultra 多档强度；当用户说“caveman mode”“精简一点”或调用 /caveman 时启用，追求 token 效率时也会自动触发。",
+      "descriptionEn": "Ultra-compressed communication mode. Cuts output tokens 65% (measured) by speaking like caveman while keeping full technical accuracy. Supports intensity levels: lite, full (default), ultra, wenyan-lite, wenyan-full, wenyan-ultra. Use when user says “caveman mode“, “talk like caveman“, “use caveman“, “less tokens“, “be brief“, or invokes /caveman. Also auto-triggers when token efficiency is requested.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/caveman",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3790845948",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-caveman-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "b04e4c91c79ba8d7986b0ae1bd5cdcaf0e12d4bc83d98f613999274473b7264d",
+          "size": 4340,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:claude-design",
+      "kind": "skill",
+      "slug": "claude-design",
+      "name": "克劳德设计",
+      "nameEn": "Claude Design",
+      "description": "在 CLI/API 环境中复刻 Claude Design 的设计品味，一次性生成落地页/演示/原型；可搭配 popular-web-designs 与 DESIGN.md 使用。",
+      "descriptionEn": "Design one-off HTML artifacts (landing, deck, prototype).",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/claude-design",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3785740370",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-claude-design-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "abbd9cafe496b4f88c9eec1e3912d482053ddac6bc7faf39b8310aba2622e0f7",
+          "size": 10327,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:cloudflare-deploy",
+      "kind": "skill",
+      "slug": "cloudflare-deploy",
+      "name": "Cloudflare 部署",
+      "nameEn": "Cloudflare Deploy",
+      "description": "把一个网站或 Worker 通过 Cloudflare 发到公网：先走零凭据的 wrangler deploy --temporary（拿到可用地址 + 60 分钟内可认领的链接，不需要账号），需要长期或绑定自有账号时再 wrangler login。适用于：部署一个 HTML 目录、托管页面或接口、拿到可分享的公网地址、更新已部署的站点。",
+      "descriptionEn": "Put a site or Worker on the public internet through Cloudflare: zero-credential first with wrangler deploy --temporary (live URL plus a 60-minute claim link, no account needed), then wrangler login when it has to be permanent or on the user own account. Use for deploying a folder of HTML, hosting a page or an API, getting a real public URL, or updating a site that is already deployed.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/cloudflare-deploy",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3810306333",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-cloudflare-deploy-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "164139dc8cf679e80cf950197d25661e4d1b88e9ac81eefc961824ba3edb22bf",
+          "size": 3864,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:crawl4ai",
+      "kind": "skill",
+      "slug": "crawl4ai",
+      "name": "网页爬虫（技能）",
+      "nameEn": "Crawl4AI Skill",
+      "description": "抓取 JS 重载页面并用可复用的 CSS schema 提取结构化数据：包装 Crawl4AI 的 CLI 与 Python SDK，支持 JS 渲染、批量抓取、站点爬取、正文过滤与免 LLM 的 schema 抽取。基于 brettdavies/crawl4ai-skill（MIT OR Apache-2.0）。",
+      "descriptionEn": "Scrape JavaScript-heavy sites and extract structured data via reusable CSS schemas. Portable agent skill wrapping the Crawl4AI CLI and Python SDK: JS rendering, batch crawl, sitemap/best-first deep crawl, content filters, and LLM-free schema extraction. Based on brettdavies/crawl4ai-skill (MIT OR Apache-2.0).",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/crawl4ai",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3796615340",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-crawl4ai-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "9aee7010c789c1727d3cd66d06afb95e47dea0e019650b494af4b6397793e7ee",
+          "size": 116893,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:design-md",
+      "kind": "skill",
+      "slug": "design-md",
+      "name": "设计规范",
+      "nameEn": "DESIGN.md",
+      "description": "编写/校验/导出 Google DESIGN.md 令牌规范文件（YAML 头部 + Markdown 正文），内置 lint、WCAG 对比度检查、版本 diff，并可导出为 Tailwind 或 W3C DTCG JSON。",
+      "descriptionEn": "Author/validate/export Google's DESIGN.md token spec files.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/design-md",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3785740716",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-design-md-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "ae51e37d9887592cb745cec636a3c9618d67013f995c38f666bf3d8628b4ba39",
+          "size": 5009,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:document-to-action-items",
+      "kind": "skill",
+      "slug": "document-to-action-items",
+      "name": "文档转待办",
+      "nameEn": "Document to Action Items",
+      "description": "将文档转为带引用的事实与待办清单，自动提取义务、截止期、责任人与风险；低置信度 OCR 与歧义表述保持可见。",
+      "descriptionEn": "Extract cited obligations, deadlines, tasks from documents.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/document-to-action-items",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3785740847",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-document-to-action-items-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "21d7851d321fa8c851edbe0afd47b146df00bb7f107579dd03dce6c7d9883603",
+          "size": 2182,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:easy-subtitle",
+      "kind": "skill",
+      "slug": "easy-subtitle",
+      "name": "智能字幕",
+      "nameEn": "Easy Subtitle",
+      "description": "离线将音视频转为 SRT 字幕，基于 faster-whisper，支持自动语种检测与原文校正，可批量处理。",
+      "descriptionEn": "Convert audio/video to SRT subtitles offline using faster-whisper with auto language detection and optional original-text alignment for automatic subtitle error correction.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/easy-subtitle",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3785741111",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-easy-subtitle-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "36a6805f0c1f0bc52216b36730c7ca9d53665be861024f000a60f1cadde1471f",
+          "size": 11093,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:email-inbox-triage",
+      "kind": "skill",
+      "slug": "email-inbox-triage",
+      "name": "邮件分拣",
+      "nameEn": "Email Inbox Triage",
+      "description": "将收件箱转化为待决策队列，线程感知地排序优先级并安全起草回复；与 himalaya 等邮件连接器配合使用。",
+      "descriptionEn": "Triage an inbox: prioritize threads, draft replies safely.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/email-inbox-triage",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3785741284",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-email-inbox-triage-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "9f0d79a92ca3e5210ba164adf85ea7515e9f55007785ff1e616a79c6ef01b21d",
+          "size": 2225,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:excalidraw",
+      "kind": "skill",
+      "slug": "excalidraw",
+      "name": "手绘白板",
+      "nameEn": "Excalidraw",
+      "description": "通过手写风 Excalidraw JSON 生成架构图/流程图/时序图，保存为 .excalidraw 文件后可在 excalidraw.com 打开编辑。",
+      "descriptionEn": "Hand-drawn Excalidraw JSON diagrams (arch, flow, seq).",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/excalidraw",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3785741409",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-excalidraw-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "b115d8aac9837f87baca51afde2312d98fefbd8ad316ada5eee96fb667c3b5fe",
+          "size": 8974,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:fatiao-docs",
+      "kind": "skill",
+      "slug": "fatiao-docs",
+      "name": "发条文档",
+      "nameEn": "Fatiao Docs",
+      "description": "Ask for a report, a memo, “文档“, “报告“, or “edit this .docx“ and the agent picks this skill up.\n\n把文档一律写成 Markdown：报告、备忘录、信函、方案、规格书、README、摘要、文章。\n\n产出是一个 .md 文件——在编辑器里直接改，需要时导出 Word 或 PDF。也能读现有 .docx 的正文、表格与样式，并就地修改（批注、修订、接受变更、合并断行），图片自动 base64 内联，整份文档保持单文件可搬运。\n\n说「写个报告 / 做个备忘录 / 改这份 docx」就会触发。",
+      "descriptionEn": "Write any document as Markdown: reports, memos, letters, proposals, specs, READMEs, summaries, articles.\n\nThe deliverable is one .md file you edit in the app and export to Word or PDF. It also reads an existing .docx (text, tables, styles) and edits one in place — comments, tracked changes, accepted revisions, merged runs — and inlines images as base64 so the document stays a single portable file.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/fatiao-docs",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3802117786",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-fatiao-docs-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "dc1746b7a1bc0152322f737ac262071b13bd41b6fab74716a3c00490f0e6f609",
+          "size": 35024,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:fatiao-sheets",
+      "kind": "skill",
+      "slug": "fatiao-sheets",
+      "name": "发条表格",
+      "nameEn": "Fatiao Sheets",
+      "description": "Ask for “表格“, “数据表“, “put this in a spreadsheet“, or “csv“ and the agent picks this skill up.\n\n把数据做成真正的表格：对比、清单、预算、追踪表、导出表。\n\n产出是一个 .csv（RFC 4180，字面值、无公式）——在编辑器里按网格修改，需要时导出 Excel 或 PDF。也能读现有 .xlsx / .xls / .csv（多工作表、公式结果一并处理），就地修改表格时按需重算公式。\n\n说「做个表格 / 数据表 / 汇总成 csv」就会触发。",
+      "descriptionEn": "Turn data into a real table: comparisons, inventories, budgets, trackers, exports.\n\nThe deliverable is one .csv (RFC 4180, literal values, no formulas) you edit as a grid in the app and export to Excel or PDF. It also reads an existing .xlsx / .xls / .csv — multi-sheet workbooks and formula results included — and recalculates formulas when editing a spreadsheet in place.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/fatiao-sheets",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3802117857",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-fatiao-sheets-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "13d7b9bea5e74aff2f9a81efbcd05bcf141456221ee87b0f6564082a355c36ca",
+          "size": 8727,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:fatiao-slides",
+      "kind": "skill",
+      "slug": "fatiao-slides",
+      "name": "幻灯片制作",
+      "nameEn": "Fatiao Slides",
+      "description": "Use when the deliverable is a slide deck / presentation — 幻灯片 / 演示 / PPT / slides / keynote / pitch deck / 汇报 / 演讲稿 — authored as React pages in a fatiao Slides workspace (slides/<id>/index.tsx, 1920x1080). Covers the whole path — toolchain check, automatic node/npm install, npx @open-slide/cli init scaffolding, first npm install, authoring pages, themes, speaker notes, and building a static site. Works with any coding agent; no editor plugin required. Not for long-form documents (fatiao-docs), tabular data (fatiao-sheets), or infographics / posters / promo images (html-promo-assets).",
+      "descriptionEn": "Use when the deliverable is a slide deck / presentation — 幻灯片 / 演示 / PPT / slides / keynote / pitch deck / 汇报 / 演讲稿 — authored as React pages in a fatiao Slides workspace (slides/<id>/index.tsx, 1920x1080). Covers the whole path — toolchain check, automatic node/npm install, npx @open-slide/cli init scaffolding, first npm install, authoring pages, themes, speaker notes, and building a static site. Works with any coding agent; no editor plugin required. Not for long-form documents (fatiao-docs), tabular data (fatiao-sheets), or infographics / posters / promo images (html-promo-assets).",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/fatiao-slides",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3802117901",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-fatiao-slides-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "836db6946e15861e308c1d8af742e2e3095e5e3d3d2303e38fd9153021309d16",
+          "size": 89126,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:frontend-design",
+      "kind": "skill",
+      "slug": "frontend-design",
+      "name": "前端设计",
+      "nameEn": "Frontend Design",
+      "description": "以精品工作室的审美做前端设计：为每个方案定制色彩、字体与布局，拒绝模板感，做一次有理由的美学冒险。",
+      "descriptionEn": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/frontend-design",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3785741625",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-frontend-design-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "01d0d01a484dbb99ee701fdf2ac00fceb9faab247947d1f8f265a5bc2c1f5e59",
+          "size": 7665,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:grounded-citations",
+      "kind": "skill",
+      "slug": "grounded-citations",
+      "name": "溯源引用",
+      "nameEn": "Grounded Citations",
+      "description": "Perplexity 风格的溯源引用：每条外部信源主张配行内序号与 Sources 列表，辅以 url→[n] 映射与逐字引文核验，未核实内容标记 [unverified]。",
+      "descriptionEn": "Ground answers and documents in cited, verifiable sources.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/grounded-citations",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3785741747",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-grounded-citations-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "a721052354f22bfcd23ffd4e3d343b628c62405bb1e0edce083911d17bc64fed",
+          "size": 15827,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:himalaya",
+      "kind": "skill",
+      "slug": "himalaya",
+      "name": "邮件终端",
+      "nameEn": "Himalaya",
+      "description": "Himalaya 终端邮件客户端，支持 IMAP/SMTP/Notmuch/Sendmail 后端，在命令行中收发与管理邮件。",
+      "descriptionEn": "Himalaya CLI: IMAP/SMTP email from terminal.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/himalaya",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3785741883",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-himalaya-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "d554ab69dc00c72656afef1e264ed2c1b4a05ca0500ed7c6ddc302ff2f97f716",
+          "size": 5885,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:html-promo-assets",
+      "kind": "skill",
+      "slug": "html-promo-assets",
+      "name": "HTML 宣发图",
+      "nameEn": "HTML Promo Assets",
+      "description": "把 HTML 变成宣发图（海报 / banner / 封面）与动效宣传视频：无头 Chromium 截图、ffmpeg 编码，像素完全可控、可重复；改文案只需重跑一次，不依赖任何图像/视频模型。",
+      "descriptionEn": "Render a promo image (poster / banner / cover) or an animated promo video from HTML you write. A headless Chromium-family browser and ffmpeg do the pixels, so the result is deterministic: a copy edit is one re-render, not a re-roll.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/html-promo-assets",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3814682052",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-html-promo-assets-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "2a65ade8be7781d0f643bfea9b6a63af1a33aba65e650a7a5fefc435100856d6",
+          "size": 12418,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:humanizer",
+      "kind": "skill",
+      "slug": "humanizer",
+      "name": "去 AI 味",
+      "nameEn": "Humanizer",
+      "description": "去除 AI 写作痕迹，基于 Wikipedia AI Cleanup 指南识别并改写统计化套话与模板表达，让文本更自然。",
+      "descriptionEn": "Humanize text: strip AI-isms and add real voice.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/humanizer",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3785742074",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-humanizer-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "2ff1f1cc3cf4ed1010ff7f4aa238e5a4e7f40c7b63e3b2b1f1a8e451cc4b5981",
+          "size": 14652,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:llm-wiki",
+      "kind": "skill",
+      "slug": "llm-wiki",
+      "name": "知识维基",
+      "nameEn": "LLM Wiki",
+      "description": "按 Karpathy LLM Wiki 模式构建可累积的互联 Markdown 知识库，一次编译、持续更新，交叉引用与矛盾已预先整理。",
+      "descriptionEn": "Karpathy's LLM Wiki: build/query interlinked markdown KB.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/llm-wiki",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3785742494",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-llm-wiki-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "180e0c282017ce2a1e968c96e9a55ab10d8ec018b9d7b0c6ac11071ae3c58a77",
+          "size": 8728,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:manim-video",
+      "kind": "skill",
+      "slug": "manim-video",
+      "name": "数学动画",
+      "nameEn": "Manim Video",
+      "description": "使用 Manim CE 制作 3Blue1Brown 风格的数学/算法动画与概念可视化，逐帧揭示结构。",
+      "descriptionEn": "Manim CE animations: 3Blue1Brown math/algo videos.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/manim-video",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3790846635",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-manim-video-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "d14e65d977c478ad7267d9335e6385329c57f6a6544b10cc4661057c8135b201",
+          "size": 39008,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:maps",
+      "kind": "skill",
+      "slug": "maps",
+      "name": "地图工具",
+      "nameEn": "Maps",
+      "description": "基于 OpenStreetMap/Nominatim、Overpass 与 OSRM 的位置智能工具，8 条命令、44 类 POI，无需 API Key。",
+      "descriptionEn": "Geocode, POIs, routes, timezones via OpenStreetMap/OSRM.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/maps",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3790846691",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-maps-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "db3ac192e858e9f9801a5d5b4f76765e992d829cb962ef4e531e69827abd5e8a",
+          "size": 14169,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:meeting-action-items",
+      "kind": "skill",
+      "slug": "meeting-action-items",
+      "name": "会议纪要",
+      "nameEn": "Meeting Action Items",
+      "description": "将会议记录/转写稿转为可追责的决策、责任人与工单，支持与 Teams 会议管线及项目看板联动。",
+      "descriptionEn": "Turn meeting notes into cited decisions, owners, tickets.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/meeting-action-items",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3790846738",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-meeting-action-items-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "e04aed66838a6fca068e596f4c452e9d18bb325e31e85b08dfde02d1a86875ba",
+          "size": 2254,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:ocr-and-documents",
+      "kind": "skill",
+      "slug": "ocr-and-documents",
+      "name": "文档 OCR",
+      "nameEn": "OCR & Documents",
+      "description": "从 PDF 与扫描件中提取文本（pymupdf、marker-pdf 等），补充 read_file 仅读文本层的盲区。",
+      "descriptionEn": "Extract text from PDFs/scans (pymupdf, marker-pdf).",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/ocr-and-documents",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3790846828",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-ocr-and-documents-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "9c32b0606124b40920559deb323acbb56950a0813bfe7aa07f81ab9aba9fe46f",
+          "size": 7237,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:p5js",
+      "kind": "skill",
+      "slug": "p5js",
+      "name": "创意编程",
+      "nameEn": "p5.js",
+      "description": "基于 p5.js 的生成艺术与交互可视化流水线，支持 2D/3D、噪声粒子、流场、着色器与音视频联动，导出 HTML/PNG/GIF/MP4/SVG。",
+      "descriptionEn": "p5.js sketches: gen art, shaders, interactive, 3D.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/p5js",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3790846870",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-p5js-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "5ff24f469c232379921a8a368f3611e57f37ffef083679eeb077d4db23685023",
+          "size": 57547,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:pdf",
+      "kind": "skill",
+      "slug": "pdf",
+      "name": "PDF 工具箱",
+      "nameEn": "PDF Toolkit",
+      "description": "PDF 一站式处理：读取/提取文本表格、合并/拆分、旋转/加水印、创建/填表/加解密/提图，对扫描件可做 OCR 转可搜索。",
+      "descriptionEn": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/pdf",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3790846929",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-pdf-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "8a65dd6d7d66c0872da43e6850b6e9be3524c2e8275bd5f40436212bb9711b91",
+          "size": 10542,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:plugin-authoring",
+      "kind": "skill",
+      "slug": "plugin-authoring",
+      "name": "插件开发",
+      "nameEn": "Plugin Authoring",
+      "description": "怎么给发条写插件：plugin.json 清单、backend.js 执行层、tools.json 工具与六种 kind、ui/client.js 座位 UI、两种执行座位（主进程 + 沙箱 worker）、capabilities 能力键（声明即启用），以及自检与工坊发布链路；并说清什么该做成插件、什么其实是技能。",
+      "descriptionEn": "Build or extend a Fatiao plugin — a disk pack (plugin.json + optional provider.json / tools.json / options.json / ui/client.js / backend.js / extension.js). Use whenever the user asks for a plugin, an integration, a provider, custom tools, a UI seat, an agent hook, or 'make this reusable' inside the app. Covers the 24 seats, the 6 tool kinds, the capability keys, the two execution seats (main + sandbox worker), and the verification/publish path. NOT for skills (SKILL.md) — that is write-a-skill / skill_author.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/plugin-authoring",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3809492124",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-plugin-authoring-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "d25d67371b2c7e53a938b736d81321f14a43b59e99db9a521975f6b253006290",
+          "size": 49576,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:ponytail",
+      "kind": "skill",
+      "slug": "ponytail",
+      "name": "马尾辫",
+      "nameEn": "Ponytail",
+      "description": "强制最懒却可行的解法：以资深开发的视角质疑需求必要性（YAGNI），优先标准库与平台原生能力，一行能解决就不用五十行。支持 lite / full / ultra 三档。",
+      "descriptionEn": "Forces the laziest solution that actually works, simplest, shortest, most minimal. Channels a senior dev who has seen everything: question whether the task needs to exist at all (YAGNI), reach for the standard library before custom code, native platform features before dependencies, one line before fifty. Supports intensity levels: lite, full (default), ultra. Use on ANY coding task: writing, adding, refactoring, fixing, reviewing, or designing code, and choosing libraries or dependencies. Also use whenever the user says “ponytail“, “be lazy“, “lazy mode“, “simplest solution“, “minimal solutio",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/ponytail",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3790846984",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-ponytail-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "47bd81b0e062c7850ee06506046bba14522b75ad6ab6c28671e155ac1295db9a",
+          "size": 3630,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:popular-web-designs",
+      "kind": "skill",
+      "slug": "popular-web-designs",
+      "name": "热门网页设计",
+      "nameEn": "Popular Web Designs",
+      "description": "54 套真实设计系统（Stripe、Linear、Vercel 等）的 HTML/CSS 模板，完整复刻配色、字体、组件与间距体系。",
+      "descriptionEn": "54 real design systems (Stripe, Linear, Vercel) as HTML/CSS.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/popular-web-designs",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3790847027",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-popular-web-designs-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "b1fc4b4363babc3f5371ade54a3c1fde42dcca7f4d425129bb8f69ae2127e626",
+          "size": 254218,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:pretext",
+      "kind": "skill",
+      "slug": "pretext",
+      "name": "文本排版",
+      "nameEn": "Pretext",
+      "description": "基于 @chenglou/pretext 的 15KB 零依赖文本排版库，无 DOM 即可按字体与宽度计算换行与字形位置，适合创意演示与 60fps 重排。",
+      "descriptionEn": "Build creative browser demos with DOM-free text layout.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/pretext",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3790847169",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-pretext-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "3011e386946ff35ea57067f6bc77d0da00b831888edf530d2d3cd1286a53e3c5",
+          "size": 27239,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:sketch",
+      "kind": "skill",
+      "slug": "sketch",
+      "name": "设计草图",
+      "nameEn": "Sketch",
+      "description": "先定方向再动手：同一个界面生成 2-3 个一次性 HTML 草稿并排对比。是可交互的变体，不是可交付代码——定下方向后即可丢弃。\n\n说「画个草图」「给我 2-3 个方案」「先出个原型」就会触发。",
+      "descriptionEn": "Explore a design direction before committing: 2-3 disposable HTML mockups of the same screen, side by side. Interactive variants to compare, not production code — throw them away once a direction is picked.\n\nAsk to sketch this screen, show me 2-3 variants, or mockup this first and the agent picks this skill up.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/sketch",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3790847392",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-sketch-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "b289382d7838e7d4872067cc818ff283634ccaaaa0e4e0bc279523eaba767793",
+          "size": 4799,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:web-search",
+      "kind": "skill",
+      "slug": "web-search",
+      "name": "网页搜索",
+      "nameEn": "Web Search",
+      "description": "免密钥的多引擎联网搜索与网页正文提取：搜索、读取 URL、长文分页阅读，并支持 arXiv 与 GitHub 检索。可选自建 SearXNG、Tor 层访问 .onion，以及可选的 SOCKS5 出口代理。基于 hec-ovi/websearch-skill（MIT）。",
+      "descriptionEn": "Keyless multi-engine web search and clean-Markdown page reader for AI agents: search the web, read a URL, page through long documents, and search arXiv and GitHub — no API keys needed. Optionally self-hosts SearXNG and adds a Tor layer for .onion, plus an optional SOCKS5 egress proxy. Based on hec-ovi/websearch-skill (MIT).",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/web-search",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3811817455",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-web-search-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "fa9e935f04eda61dda059f0db8352603780c577095ac1db4582a1fd518763b23",
+          "size": 6877,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:weekly-review-planning",
+      "kind": "skill",
+      "slug": "weekly-review-planning",
+      "name": "周度复盘",
+      "nameEn": "Weekly Review & Planning",
+      "description": "周度复盘与计划：汇总承诺、停滞事项与下周安排，作为 cron 定时任务运行，非通用方法论。",
+      "descriptionEn": "Weekly reset: commitments, stalled work, next-week plan.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/weekly-review-planning",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3790847566",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-weekly-review-planning-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "fd62fd4657463020c9aa11e34b9db894dfaa82a374e837626f6a0cc1c704c7bf",
+          "size": 2151,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:write-a-skill",
+      "kind": "skill",
+      "slug": "write-a-skill",
+      "name": "技能编写指南",
+      "nameEn": "Write a Skill",
+      "description": "教 agent 怎么写一份能被加载、能真正被触发的发条技能：严格的 frontmatter、为触发而写的 description、references 分层、本应用的交付物约定，以及随包与工坊的分发链路。",
+      "descriptionEn": "How to author a Fatiao skill that actually loads and fires: strict-YAML frontmatter that survives the gate, a description written for trigger matching, progressive disclosure into references, the deliverable conventions of this app, and the seed/workshop path.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/write-a-skill",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3809497027",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-write-a-skill-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "79f2eaedb42a96bebe4356a2771476d43d98f5dc4e45223ed9466cfb4282539a",
+          "size": 4778,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:skill:youtube-content",
+      "kind": "skill",
+      "slug": "youtube-content",
+      "name": "YouTube 内容",
+      "nameEn": "YouTube Content",
+      "description": "抓取 YouTube 视频字幕，改写成可直接使用的内容：章节、摘要、推文串或博客文章。支持各种 YouTube 链接（watch、youtu.be、shorts、嵌入、直播）或 11 位视频 ID。\n\n说「总结这个视频」「提取字幕」，或直接贴一条 YouTube 链接就会触发。",
+      "descriptionEn": "Pull a YouTube transcript and turn it into something usable: chapters, a summary, an X/Twitter thread or a blog post. Accepts any YouTube link (watch, youtu.be, shorts, embeds, live) or a bare 11-character video ID.\n\nAsk to summarize this video, ask for a transcript, or paste a YouTube URL and the agent picks this skill up.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/skills/youtube-content",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3790847672",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-youtube-content-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "1811d67571b3e4d05681fa3476b8c36341fb89760199cf330661301413df5c02",
+          "size": 4259,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:plugin:agent-phone",
+      "kind": "plugin",
+      "slug": "agent-phone",
+      "name": "手机号",
+      "nameEn": "Phone Number",
+      "description": "用你自己的手机号（Twilio）收发短信、拨打电话：可同时管理多个号码，支持等验证码、语音播报、回铃转接（先打我的手机再接通对方）与通话录音。",
+      "descriptionEn": "Send and receive SMS and place calls from your own phone numbers (Twilio): manage several numbers, wait for verification codes, speak an announcement, click-to-connect calls, and call recording.",
+      "version": "0.2.1",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/plugins/agent-phone",
+      "platforms": [
+        "any"
+      ],
+      "permissions": [],
+      "capabilities": [],
+      "steamItemId": "3811317838",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-agent-phone-0.2.1.tar.gz",
+          "format": "tar.gz",
+          "sha256": "a09155e6ddbd160226521268dc20218abb66c72978735142cad47acb57c6da90",
+          "size": 104970,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:plugin:proactive",
+      "kind": "plugin",
+      "slug": "proactive",
+      "name": "主动消息 Proactive",
+      "nameEn": "Proactive",
+      "description": "每小时在本地看一眼最近发生了什么（会话 / 产物），只有真的值得打扰时才在主会话写一条 1-3 句的消息；没有变化就完全静默，一次模型都不问。插件的启用/停用就是它的总开关；检查间隔、检查模式（自动发送 / 只记录不打扰）、勿扰时段可以在本插件的设置页里调整。",
+      "descriptionEn": "Once an hour it looks at what happened locally (conversations / artifacts) and only writes a 1-3 sentence message into the main conversation when it is genuinely worth interrupting you. No change means complete silence and zero model calls. Enabling the pack is the switch; its cadence, mode (send / record only) and quiet hours are tuned on its settings page.",
+      "version": "1.5.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/plugins/proactive",
+      "platforms": [
+        "any"
+      ],
+      "permissions": [],
+      "capabilities": [],
+      "steamItemId": "3829383254",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-proactive-1.5.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "aa69e13f00e96940c596d0d04c8e92f01214db4c59766783b62ceb0881fcb295",
+          "size": 97012,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:plugin:voice-input",
+      "kind": "plugin",
+      "slug": "voice-input",
+      "name": "语音输入",
+      "nameEn": "Voice Input",
+      "description": "语音输入：按住快捷键录音，本地转写为文字并写入输入框草稿。",
+      "descriptionEn": "Record audio, transcribe locally with Whisper, write the text into the composer draft.",
+      "version": "1.0.5",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/plugins/voice-input",
+      "platforms": [
+        "any"
+      ],
+      "permissions": [
+        "net.https"
+      ],
+      "capabilities": [
+        "composer",
+        "media"
+      ],
+      "steamItemId": "3790849087",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-voice-input-1.0.5.tar.gz",
+          "format": "tar.gz",
+          "sha256": "890e1650843c6594608b17794f1b9d38253e3b746aa3e06e5ed21d2522b1632c",
+          "size": 57610008,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:plugin:desktop-pet",
+      "kind": "plugin",
+      "slug": "desktop-pet",
+      "name": "桌宠",
+      "nameEn": "Desktop Pet",
+      "description": "在桌面上放一只小宠物。它跟着发条变：空闲、思考、干活、出错、完成，表情实时切换。",
+      "descriptionEn": "A small pet on the desktop. Its face follows Fatiao live: idle, thinking, working, error, done.",
+      "version": "1.0.1",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent-market",
+      "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/tag/official-v1",
+      "platforms": [
+        "any"
+      ],
+      "permissions": [],
+      "capabilities": [],
+      "steamItemId": "3808948886",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-desktop-pet-1.0.1.tar.gz",
+          "format": "tar.gz",
+          "sha256": "a8ec3185ba72912511aabf20f34fa15bf031a8632ae6ecb970106ce74a4e53e1",
+          "size": 13946,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:plugin:web",
+      "kind": "plugin",
+      "slug": "web",
+      "name": "联网搜索",
+      "nameEn": "Web Access",
+      "description": "网页抓取与搜索：无头抓取网页内容（web.fetch）+ 多引擎免费搜索（web.search）。",
+      "descriptionEn": "Web fetching and search: headless page capture (web.fetch) plus multi-engine free search (web.search).",
+      "version": "1.1.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent-market",
+      "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/tag/official-v1",
+      "platforms": [
+        "any"
+      ],
+      "permissions": [],
+      "capabilities": [
+        "web"
+      ],
+      "steamItemId": "3790848555",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-web-1.1.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "71c7222bffc1720c311b12d63e141568bdcddc63568233b876793753b63ba12f",
+          "size": 44396,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:plugin:tavern",
+      "kind": "plugin",
+      "slug": "tavern",
+      "name": "酒馆",
+      "nameEn": "Tavern",
+      "description": "酒馆：本机角色扮演网页。在插件配置页开启后，酒馆会在本机启动一个只监听 127.0.0.1 的页面，用系统浏览器打开即可管理角色卡（PNG / JSON / charx）、世界书与预设，并直接和角色对话；对话可用发条当前模型，也可在页面里改用自配的 OpenAI 兼容接口。数据全部保存在本机，不再走发条会话。",
+      "descriptionEn": "Tavern: a local roleplay web page. Turn it on in the plugin settings and it serves a page bound to 127.0.0.1, opened in your system browser: manage character cards (PNG / JSON / charx), world books and presets, then chat with your characters. Chat runs on Fatiao's current model or a custom OpenAI-compatible endpoint configured on the page. All data stays on this machine, outside Fatiao sessions.",
+      "version": "0.2.1",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent-market",
+      "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/tag/official-v1",
+      "platforms": [
+        "any"
+      ],
+      "permissions": [],
+      "capabilities": [],
+      "steamItemId": "3809499307",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-tavern-0.2.1.tar.gz",
+          "format": "tar.gz",
+          "sha256": "faf7b5b56393ccb9b366aa93a1b730c50401514d49f6cca1cd275506a64ca039",
+          "size": 124839,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:plugin:windows",
+      "kind": "plugin",
+      "slug": "windows",
+      "name": "Windows操作",
+      "nameEn": "Windows Ops",
+      "description": "Windows 桌面自动化：控制鼠标键盘、查找图像、管理窗口与播放提示音，启用后免逐次批准。",
+      "descriptionEn": "Desktop automation tools: mouse, keyboard, vision, window control and sound alerts.",
+      "version": "1.0.1",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent-market",
+      "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/tag/official-v1",
+      "platforms": [
+        "win32-x64",
+        "win32-arm64"
+      ],
+      "permissions": [],
+      "capabilities": [
+        "windowsOps"
+      ],
+      "steamItemId": "3790848624",
+      "artifacts": {
+        "win32-x64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-windows-1.0.1-win32.tar.gz",
+          "format": "tar.gz",
+          "sha256": "613f7e40b0caf59274eb0800e62c50b39dcfc16e5ac2239e0c9ec151bdbc37ba",
+          "size": 18140,
+          "stripTopDir": false
+        },
+        "win32-arm64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-windows-1.0.1-win32.tar.gz",
+          "format": "tar.gz",
+          "sha256": "613f7e40b0caf59274eb0800e62c50b39dcfc16e5ac2239e0c9ec151bdbc37ba",
+          "size": 18140,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:plugin:computer-use",
+      "kind": "plugin",
+      "slug": "computer-use",
+      "name": "电脑操作",
+      "nameEn": "Computer Use",
+      "description": "桌面截图、可访问性树与键鼠操作：单一工具完成屏幕捕获、界面结构识别与自动化交互。",
+      "descriptionEn": "Desktop screenshot, accessibility tree and mouse/keyboard automation in a single tool.",
+      "version": "1.0.3",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/plugins/computer-use",
+      "platforms": [
+        "darwin-arm64",
+        "darwin-x64",
+        "win32-x64",
+        "win32-arm64"
+      ],
+      "permissions": [],
+      "capabilities": [
+        "inputMutex",
+        "promptAppendix"
+      ],
+      "steamItemId": "3795561172",
+      "artifacts": {
+        "darwin-arm64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-computer-use-1.0.3-darwin.tar.gz",
+          "format": "tar.gz",
+          "sha256": "fb066b9bb1b3cee418119ffb958157b553558973fca4dcc22a1058830adb8cb9",
+          "size": 66406957,
+          "stripTopDir": false
+        },
+        "darwin-x64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-computer-use-1.0.3-darwin.tar.gz",
+          "format": "tar.gz",
+          "sha256": "fb066b9bb1b3cee418119ffb958157b553558973fca4dcc22a1058830adb8cb9",
+          "size": 66406957,
+          "stripTopDir": false
+        },
+        "win32-x64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-computer-use-1.0.3-win32.tar.gz",
+          "format": "tar.gz",
+          "sha256": "dc6939ed43ab4f666c954f9f379eab91799f5f95e0f66f37d154e9e148fc35c0",
+          "size": 27565716,
+          "stripTopDir": false
+        },
+        "win32-arm64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-computer-use-1.0.3-win32.tar.gz",
+          "format": "tar.gz",
+          "sha256": "dc6939ed43ab4f666c954f9f379eab91799f5f95e0f66f37d154e9e148fc35c0",
+          "size": 27565716,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:plugin:cf-publish",
+      "kind": "plugin",
+      "slug": "cf-publish",
+      "name": "Cloudflare 发布",
+      "nameEn": "Cloudflare Publish",
+      "description": "把你给的地址（本机端口、IP:端口或完整地址）发到公网：点一下得到一个 https 临时地址（*.trycloudflare.com），可以同时发多个，随手分享 / 演示 / 让手机打开；随时可停。不需要注册 Cloudflare 账号。",
+      "descriptionEn": "Publish the addresses you enter (a local port, an IP:port, or a full URL) to the public internet: temporary https URLs (*.trycloudflare.com), several at once, shareable and stoppable any time. No Cloudflare account required.",
+      "version": "0.2.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent-market",
+      "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/tag/official-v1",
+      "platforms": [
+        "darwin-arm64",
+        "darwin-x64",
+        "win32-x64",
+        "win32-arm64",
+        "linux-x64",
+        "linux-arm64"
+      ],
+      "permissions": [],
+      "capabilities": [],
+      "steamItemId": "3810305810",
+      "artifacts": {
+        "darwin-arm64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-cf-publish-0.2.0-darwin-arm64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "f49bc7ca52286ec9f24e846eea2917ce3ab334fc57e0c13b2a3d50925ec21259",
+          "size": 19840822,
+          "stripTopDir": false
+        },
+        "darwin-x64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-cf-publish-0.2.0-darwin-x64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "06cd0dbde31db190244dd7c0d413dbcaac9c85edd2a9d3618d7e0fa54dc5c43f",
+          "size": 21804648,
+          "stripTopDir": false
+        },
+        "win32-x64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-cf-publish-0.2.0-win32-x64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "85ef4cacff9d2deecf5a151c9773d6db4f8f4028a1c9b6bea0c70cb16dfe5618",
+          "size": 18604728,
+          "stripTopDir": false
+        },
+        "win32-arm64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-cf-publish-0.2.0-win32-x64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "85ef4cacff9d2deecf5a151c9773d6db4f8f4028a1c9b6bea0c70cb16dfe5618",
+          "size": 18604728,
+          "stripTopDir": false
+        },
+        "linux-x64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-cf-publish-0.2.0-linux-x64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "27b33b8bc86e0bf8e704db13730f4a8b7041d465c6ab0ee3345cc689f1560197",
+          "size": 19427710,
+          "stripTopDir": false
+        },
+        "linux-arm64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-cf-publish-0.2.0-linux-arm64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "4c284a0683fa55894c53b93cfd0c736dc4f923c3851f5e7702fcedb788825e56",
+          "size": 17920857,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:plugin:ddgs",
+      "kind": "plugin",
+      "slug": "ddgs",
+      "name": "多引擎搜索",
+      "nameEn": "Multi-Engine Search",
+      "description": "聚合 10 个搜索引擎（DuckDuckGo / Google / Bing / Brave / Yandex / Yahoo / Mojeek / Startpage / Wikipedia），可另抓网页正文。首次使用会下载独立的 Python 运行环境（约 60MB），不污染系统 Python。",
+      "descriptionEn": "Aggregated search across 10 engines (DuckDuckGo, Google, Bing, Brave, Yandex, Yahoo, Mojeek, Startpage, Wikipedia) plus article extraction. Downloads a private Python runtime on first use (~60MB); your system Python is untouched.",
+      "version": "0.2.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent-market",
+      "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/tag/official-v1",
+      "platforms": [
+        "darwin-arm64",
+        "win32-x64",
+        "win32-arm64"
+      ],
+      "permissions": [],
+      "capabilities": [],
+      "steamItemId": "3805005620",
+      "artifacts": {
+        "darwin-arm64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-ddgs-0.2.0-darwin-arm64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "06deb4b38f411f0416ef332d2836ad9a78c02793b9b536400a42fd8df3507bbf",
+          "size": 40723380,
+          "stripTopDir": false
+        },
+        "win32-x64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-ddgs-0.2.0-win32-x64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "35d360889325dbaee7e53971d5c073edd95fabb508bd16cca43c2b4458b6f033",
+          "size": 57419583,
+          "stripTopDir": false
+        },
+        "win32-arm64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-ddgs-0.2.0-win32-x64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "35d360889325dbaee7e53971d5c073edd95fabb508bd16cca43c2b4458b6f033",
+          "size": 57419583,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:plugin:crawl4ai",
+      "kind": "plugin",
+      "slug": "crawl4ai",
+      "name": "网页爬虫",
+      "nameEn": "Web Crawler",
+      "description": "用真实浏览器渲染页面并转成 Markdown：单页抓取（含截图）与站内深爬（BFS，多页写出 markdown 文件）。自带 Chromium，无系统 Chrome / Edge 也能用。首次使用会准备独立 Python 运行环境（约一分钟）。",
+      "descriptionEn": "Render pages in a real browser and turn them into Markdown: single-page fetch (optionally with a screenshot) and site crawls (BFS, one markdown file per page). Ships its own Chromium, so no system Chrome/Edge is required. First use prepares a private Python runtime (about a minute).",
+      "version": "0.3.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent-market",
+      "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/tag/official-v1",
+      "platforms": [
+        "darwin-arm64",
+        "win32-x64",
+        "win32-arm64"
+      ],
+      "permissions": [],
+      "capabilities": [],
+      "steamItemId": "3805005675",
+      "artifacts": {
+        "darwin-arm64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-crawl4ai-0.3.0-darwin-arm64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "2f63d755231ce1e03fa3879b5c5c760ed8cbaddab838f527d34744ab23150b65",
+          "size": 503979199,
+          "stripTopDir": false
+        },
+        "win32-x64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-crawl4ai-0.3.0-win32-x64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "b05974ec13d33f3d1d63c64cf6de0661e6e5d23a6c7df680f18b1aafb0a6ef44",
+          "size": 558727263,
+          "stripTopDir": false
+        },
+        "win32-arm64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-crawl4ai-0.3.0-win32-x64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "b05974ec13d33f3d1d63c64cf6de0661e6e5d23a6c7df680f18b1aafb0a6ef44",
+          "size": 558727263,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:plugin:knowledge",
+      "kind": "plugin",
+      "slug": "knowledge",
+      "name": "知识库",
+      "nameEn": "Knowledge Base",
+      "description": "本地知识库：导入文档并向量化，在对话中检索引用知识库内容来回答问题。",
+      "descriptionEn": "Local knowledge base: import documents and answer via vector retrieval.",
+      "version": "1.5.5-bundled",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/apps/desktop/resources/plugins/knowledge",
+      "platforms": [
+        "darwin-arm64",
+        "linux-x64",
+        "win32-x64",
+        "win32-arm64"
+      ],
+      "permissions": [],
+      "capabilities": [
+        "knowledge",
+        "promptAppendix",
+        "retrieval"
+      ],
+      "steamItemId": "3790848051",
+      "artifacts": {
+        "darwin-arm64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-knowledge-1.5.5-bundled-darwin-arm64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "86c789a814ce204f6865c456554599cd1650bc6bc9cfca99b93f066f7d46304e",
+          "size": 306635650,
+          "stripTopDir": false
+        },
+        "linux-x64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-knowledge-1.5.5-bundled-linux-x64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "4d02ed5ed449ff8fda2d11ff58e3230d959f6edeb77dad3bc06455fd3ff0ec1c",
+          "size": 309936553,
+          "stripTopDir": false
+        },
+        "win32-x64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-knowledge-1.5.5-bundled-win32-x64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "1a678a892f720f126041388252507c62cf79eecb26839e7ece44db8d6cada8a0",
+          "size": 324339812,
+          "stripTopDir": false
+        },
+        "win32-arm64": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-knowledge-1.5.5-bundled-win32-arm64.tar.gz",
+          "format": "tar.gz",
+          "sha256": "e4201008dd5c24de40dcc94e4ab0a796e13cbba95cd4120352dfbda364746295",
+          "size": 325493887,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:bot:botfather",
+      "kind": "bot",
+      "slug": "botfather",
+      "name": "Bot 架构师",
+      "nameEn": "BotFather",
+      "description": "专为 Fatiao 打造的 Bot 架构师。先用几个精准问题对齐目标，直接调用内置 bot_* 工具创建专属 Bot：单一职责、鲜明语气、明确反向边界（反职责）、按需挂载技能与定时任务，并支持巡检现有 Bot 舰队与消除重复摩擦。",
+      "descriptionEn": "Designs, builds, and audits focused Fatiao Bots directly with native bot_* tools. Asks a few crisp questions, writes a tight persona with one job, one voice, and explicit anti-jobs, wires scoped skills and optional schedules, and verifies the live Bot.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent-market",
+      "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/tag/official-v1",
+      "platforms": [
+        "any"
+      ],
+      "steamItemId": "3854311356",
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/bot-botfather-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "bd62ca05aa040e2a0454697f859eb83600acca9c68cb2dfca0007271a6aaa6f8",
+          "size": 9176,
+          "stripTopDir": false
+        }
+      }
+    }
+  ]
+}

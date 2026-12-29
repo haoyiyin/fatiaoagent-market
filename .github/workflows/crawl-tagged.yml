@@ -1,0 +1,58 @@
+name: Crawl Tagged Catalog
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dist-branch
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Prepare dist branch worktree
+        run: |
+          set -euo pipefail
+          rm -rf "$RUNNER_TEMP/dist"
+          if git fetch origin dist; then
+            git worktree add --detach "$RUNNER_TEMP/dist" origin/dist
+            git -C "$RUNNER_TEMP/dist" checkout -B dist
+          else
+            git worktree add --detach "$RUNNER_TEMP/dist"
+            git -C "$RUNNER_TEMP/dist" checkout --orphan dist
+            # checkout --orphan keeps every main file staged; drop them so dist
+            # starts empty instead of leaking scripts/, README.md, etc.
+            git -C "$RUNNER_TEMP/dist" rm -rf --ignore-unmatch .
+          fi
+      - name: Crawl tagged repositories
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/crawl-tagged.mjs "$RUNNER_TEMP/dist"
+      - name: Commit and push dist updates
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/dist"
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]"
+          git add -A tagged.json report.json
+          if [ -d readmes ]; then
+            git add -A readmes
+          else
+            echo "No readmes directory produced (empty catalog)"
+          fi
+          if git diff --cached --quiet; then
+            echo "No dist changes to commit"
+          else
+            git commit -m "Update tagged market catalog"
+            git push origin HEAD:dist
+          fi
