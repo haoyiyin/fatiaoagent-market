@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-29T04:32:29.716Z",
+  "generated": "2026-12-30T09:36:19.000Z",
   "items": [
     {
       "id": "official:skill:agent-browser",
@@ -725,8 +725,8 @@
         "any": {
           "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-plugin-authoring-1.0.0.tar.gz",
           "format": "tar.gz",
-          "sha256": "d25d67371b2c7e53a938b736d81321f14a43b59e99db9a521975f6b253006290",
-          "size": 49576,
+          "sha256": "a766e8ef479e1c58176ef78628c7946a18a8c657c6cf5484840bc4d7efe01405",
+          "size": 48723,
           "stripTopDir": false
         }
       }
@@ -914,8 +914,8 @@
         "any": {
           "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/skill-write-a-skill-1.0.0.tar.gz",
           "format": "tar.gz",
-          "sha256": "79f2eaedb42a96bebe4356a2771476d43d98f5dc4e45223ed9466cfb4282539a",
-          "size": 4778,
+          "sha256": "ba400bc2218d8d76227e4a1028f395ee5ca9cd779ec55a583cf829d61157d5b1",
+          "size": 4816,
           "stripTopDir": false
         }
       }
