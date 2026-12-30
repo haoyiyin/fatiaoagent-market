@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-30T09:36:19.000Z",
+  "generated": "2026-12-30T16:00:17.000Z",
   "items": [
     {
       "id": "official:skill:agent-browser",
@@ -1435,6 +1435,96 @@
           "format": "tar.gz",
           "sha256": "e4201008dd5c24de40dcc94e4ab0a796e13cbba95cd4120352dfbda364746295",
           "size": 325493887,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:plugin:qq-channel",
+      "kind": "plugin",
+      "slug": "qq-channel",
+      "name": "QQ 渠道",
+      "nameEn": "QQ Channel",
+      "description": "QQ 机器人渠道：扫码或填写 AppID/AppSecret 绑定官方 QQ Bot，支持一个 Bot 多账号与多 Bot 绑定、双向审批、主会话路由和出站文件发送。",
+      "descriptionEn": "QQ bot channel: scan or enter AppID/AppSecret, bind multiple QQ accounts per Fatiao bot and across bots, with bidirectional approvals, session routing and outbound file sending.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/channel-plugins/qq-channel",
+      "platforms": [
+        "any"
+      ],
+      "permissions": [
+        "net.https"
+      ],
+      "capabilities": [],
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-qq-channel-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "0d104ace6db169617e94136afce0aba39f008220947d8778133ceb787390df2a",
+          "size": 102317,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:plugin:telegram-channel",
+      "kind": "plugin",
+      "slug": "telegram-channel",
+      "name": "Telegram 渠道",
+      "nameEn": "Telegram Channel",
+      "description": "Telegram 渠道插件：用 @BotFather 的 Bot Token 连接 Telegram，支持一个 Fatiao Bot 绑定多个 Telegram 机器人、多 Bot 分配、内联按钮审批、白名单策略与出站文件发送。",
+      "descriptionEn": "Telegram channel plugin: connect with a Bot Token from @BotFather, bind multiple Telegram bots per Fatiao bot and across bots, with inline approval buttons, allowlists and outbound file sending.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/channel-plugins/telegram-channel",
+      "platforms": [
+        "any"
+      ],
+      "permissions": [
+        "net.https"
+      ],
+      "capabilities": [],
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-telegram-channel-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "3ffd587414a3f60d92abdf248b23d6e142145de8c9e5946d291b2d61aeeb19bb",
+          "size": 86416,
+          "stripTopDir": false
+        }
+      }
+    },
+    {
+      "id": "official:plugin:wechat-channel",
+      "kind": "plugin",
+      "slug": "wechat-channel",
+      "name": "微信渠道",
+      "nameEn": "WeChat Channel",
+      "description": "微信个人号渠道插件：扫码登录微信，一个 Fatiao Bot 可绑定多个微信号、多个号可分配给不同 Bot；支持白名单与审批回复、会话路由与出站文件发送。",
+      "descriptionEn": "WeChat channel plugin: sign in by scanning a QR code, bind several WeChat accounts per Fatiao bot and across bots, with allowlists, approval replies, session routing and outbound file sending.",
+      "version": "1.0.0",
+      "author": "haoyiyin",
+      "official": true,
+      "repo": "haoyiyin/fatiaoagent",
+      "url": "https://github.com/haoyiyin/fatiaoagent/tree/main/channel-plugins/wechat-channel",
+      "platforms": [
+        "any"
+      ],
+      "permissions": [
+        "net.https"
+      ],
+      "capabilities": [],
+      "artifacts": {
+        "any": {
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-wechat-channel-1.0.0.tar.gz",
+          "format": "tar.gz",
+          "sha256": "af59fe6ffa52936c1b30e616cd3e6ef886bfc64a9ebefdfe8fe4970f86d5e91c",
+          "size": 102488,
           "stripTopDir": false
         }
       }
