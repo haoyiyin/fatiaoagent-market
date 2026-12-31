@@ -1447,7 +1447,7 @@
       "nameEn": "QQ Channel",
       "description": "QQ 机器人渠道：扫码或填写 AppID/AppSecret 绑定官方 QQ Bot，支持一个 Bot 多账号与多 Bot 绑定、双向审批、主会话路由和出站文件发送。",
       "descriptionEn": "QQ bot channel: scan or enter AppID/AppSecret, bind multiple QQ accounts per Fatiao bot and across bots, with bidirectional approvals, session routing and outbound file sending.",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "author": "haoyiyin",
       "official": true,
       "repo": "haoyiyin/fatiaoagent",
@@ -1461,10 +1461,10 @@
       "capabilities": [],
       "artifacts": {
         "any": {
-          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-qq-channel-1.0.1.tar.gz",
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-qq-channel-1.0.0.tar.gz",
           "format": "tar.gz",
-          "sha256": "2b69a6a29430073199377d1695bf5e2a93b9bd9e5c0f35a238cb9e73bd2a3444",
-          "size": 103480,
+          "sha256": "0d104ace6db169617e94136afce0aba39f008220947d8778133ceb787390df2a",
+          "size": 102317,
           "stripTopDir": false
         }
       }
@@ -1477,7 +1477,7 @@
       "nameEn": "Telegram Channel",
       "description": "Telegram 渠道插件：用 @BotFather 的 Bot Token 连接 Telegram，支持一个 Fatiao Bot 绑定多个 Telegram 机器人、多 Bot 分配、内联按钮审批、白名单策略与出站文件发送。",
       "descriptionEn": "Telegram channel plugin: connect with a Bot Token from @BotFather, bind multiple Telegram bots per Fatiao bot and across bots, with inline approval buttons, allowlists and outbound file sending.",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "author": "haoyiyin",
       "official": true,
       "repo": "haoyiyin/fatiaoagent",
@@ -1491,10 +1491,10 @@
       "capabilities": [],
       "artifacts": {
         "any": {
-          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-telegram-channel-1.0.1.tar.gz",
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-telegram-channel-1.0.0.tar.gz",
           "format": "tar.gz",
-          "sha256": "229a59fd4c76d02909ea66c607099cc996f8aa9a71d03134417846d0ab923f04",
-          "size": 87671,
+          "sha256": "3ffd587414a3f60d92abdf248b23d6e142145de8c9e5946d291b2d61aeeb19bb",
+          "size": 86416,
           "stripTopDir": false
         }
       }
@@ -1507,7 +1507,7 @@
       "nameEn": "WeChat Channel",
       "description": "微信个人号渠道插件：扫码登录微信，一个 Fatiao Bot 可绑定多个微信号、多个号可分配给不同 Bot；支持白名单与审批回复、会话路由与出站文件发送。",
       "descriptionEn": "WeChat channel plugin: sign in by scanning a QR code, bind several WeChat accounts per Fatiao bot and across bots, with allowlists, approval replies, session routing and outbound file sending.",
-      "version": "1.0.1",
+      "version": "1.0.0",
       "author": "haoyiyin",
       "official": true,
       "repo": "haoyiyin/fatiaoagent",
@@ -1521,10 +1521,10 @@
       "capabilities": [],
       "artifacts": {
         "any": {
-          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-wechat-channel-1.0.1.tar.gz",
+          "url": "https://github.com/haoyiyin/fatiaoagent-market/releases/download/official-v1/plugin-wechat-channel-1.0.0.tar.gz",
           "format": "tar.gz",
-          "sha256": "78b928e088f474732e283271b0e9dfed9b802a60913600adf05663e60ce46fe1",
-          "size": 103827,
+          "sha256": "af59fe6ffa52936c1b30e616cd3e6ef886bfc64a9ebefdfe8fe4970f86d5e91c",
+          "size": 102488,
           "stripTopDir": false
         }
       }
